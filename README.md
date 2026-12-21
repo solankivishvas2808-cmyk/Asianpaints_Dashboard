@@ -134,6 +134,29 @@ This page combines key business indicators and time-based performance trends.
 - 📈 **Growth Analysis** – Revenue and profit growth measures over time.
 - 🎛️ **Filters** – Comparison option, date, region, zone, category, and dealer type.
 
+
+### 6 output
+
+## 1 Executive Overview
+<img width="1536" height="1024" alt="Page 1" src="https://github.com/user-attachments/assets/a36d85d7-4c2a-4ac0-a45e-38ab4f04fba7" />
+
+
+## 2 Regional Performance
+<img width="1536" height="1024" alt="Page 2" src="https://github.com/user-attachments/assets/952de253-4b2b-49c0-9ac3-cfdccb271d17" />
+
+
+## 3 Product Analytics
+<img width="1536" height="1024" alt="Page 3" src="https://github.com/user-attachments/assets/528a01ac-f421-4409-879f-2d2b74472161" />
+
+
+## 4 Dealer Performance
+<img width="1536" height="1024" alt="Page 4" src="https://github.com/user-attachments/assets/7ad636c1-d1ee-424b-897c-6cb8881a161e" />
+
+
+## 5 Trends & Executive Summary
+<img width="1536" height="1024" alt="Page 5" src="https://github.com/user-attachments/assets/23d65d64-ca23-4c39-a390-f4619605528b" />
+
+
 ## 🗂️ Data Model & Fields
 
 The report visuals reference business fields including the following. The PBIX report definition exposes these fields, but this README does not assume a complete list of underlying model tables or source CSV filenames.
